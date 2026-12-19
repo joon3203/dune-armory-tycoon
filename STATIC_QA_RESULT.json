@@ -1,0 +1,20 @@
+{
+  "release": "1.1.0",
+  "test_type": "static-only",
+  "embedded_sources": [
+    "Config",
+    "World",
+    "Game",
+    "Client"
+  ],
+  "upgrades": 60,
+  "research_levels": 500,
+  "verified": "Lua 5.4-compatible syntax conversion, project XML parse, source-byte equality, structural invariants",
+  "not_verified": [
+    "Roblox Studio Play",
+    "Roblox networking",
+    "DataStore persistence",
+    "Marketplace real purchase",
+    "visual performance and asset licenses"
+  ]
+}
